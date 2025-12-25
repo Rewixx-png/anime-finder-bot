@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (NEVER COMMIT THIS)
+.env
+
+# Local virtual environment
+venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Temp files (created by bot)
+temp/
+logs/
+
+# Mac OS trash
+.DS_Store
